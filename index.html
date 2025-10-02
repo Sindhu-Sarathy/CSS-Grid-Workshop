@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+    @media(max-width:1024px){
+        .container{
+            grid-template-columns: 1fr;
+
+        }
+        main{
+            display: block;
+        }
+        .products{
+              grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+        }
+        header{
+            flex-direction:column;
+            align-items:center;
+        }
+        nav{
+            margin: top 8px;
+        }
+    }
+
+        @media (max-width: 480px) {
+            .products {
+                grid-template-columns: 1fr; 
+            }
+
+            .product img {
+                height: 150px; 
+            }
+        }
+</style>
+<body>
+    <div class="container">
+    <header>
+    <h1>Marketplace</h1>
+    <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact</a>
+   </nav>
+    </header>
+    <main>
+        <div class="products">
+       <div class="product">
+                <h3>SONY Bravia</h3>
+                <img src="images/sony_bravia_led_tvs_1734354620907_1734354627703.avif" alt="SONY Bravia">
+                <p>A "Sony BRAVIA TV" is a line of high-definition TVs from Sony, featuring advanced picture technologies like OLED and Mini LED, and are powered by processors for high brightness, contrast, and color.</p>
+                <ul>
+                    <li><b>Price: </b>5000 SEK</li>
+                    <li><b>Category: </b>Electronics</li>
+                    <li><b>Rating: </b>4.5/5</li>
+                </ul>
+                <div class="email-field">
+                    <label><b>Email:</b> sarathy.sindhu@gmail.com</label>
+                </div>
+            </br> 
+                <button type="submit">View Details</button>
+       </div>
+       <div class="product">
+ <h3>Samsung</h3>
+                <img src="images/smartphone.jpg" alt="Samsung">
+                <p>A high-performance smartphone with the latest features.</p>
+                <ul>
+                    <li><b>Price: </b>4000 SEK</li>
+                    <li><b>Category: </b>Electronics</li>
+                    <li><b>Rating: </b>4.5/5</li>
+                </ul>
+                <div class="email-field">
+                    <label><b>Email:</b> sarathy.sindhu@gmail.com</label>
+                </div>
+            </br> 
+                <button type="submit">View Details</button>
+       </div>
+       </div>
+       <div class="products">
+         <div class="product">
+                <h3>SONY Wireless Headphone</h3>
+                <img src="images/sony-wh-ch520-wireless-on-ear-headphones.jpg" alt="SONY Wireless Headphone">
+                <p>The excellent noise-canceling performance along with great audio quality and a truckload of convenient features.</p>
+                <ul>
+                    <li><b>Price: </b>5000 SEK</li>
+                    <li><b>Category: </b>Electronics</li>
+                    <li><b>Rating: </b>4.5/5</li>
+                </ul>
+                <div class="email-field">
+                    <label><b>Email:</b> sarathy.sindhu@gmail.com</label>
+                </div>
+            </br> 
+                <button type="submit">View Details</button>
+       </div>
+         <div class="product">
+                <h3>Fitness Watch</h3>
+                <img src="images/fitnessWatch.avif" alt="Fitness Watch">
+                <p>Helps you monitor your daily physical activities and provides insights into your fitness level, motivating you to stay active.</p>
+                <ul>
+                    <li><b>Price: </b>5000 SEK</li>
+                    <li><b>Category: </b>Electronics</li>
+                    <li><b>Rating: </b>4.5/5</li>
+                </ul>
+                <div class="email-field">
+                    <label><b>Email:</b> sarathy.sindhu@gmail.com</label>
+                </div>
+            </br> 
+                <button type="submit">View Details</button>
+       </div>
+       </div>
+    
+    </main>
+    <footer>
+        Copyright &copy; Marketplace
+    </footer>
+    </div>
+</body>
+</html>
